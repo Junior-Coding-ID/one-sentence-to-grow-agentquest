@@ -1,0 +1,1 @@
+Let users pin an existing badge on their profile as a mint goal: daily check-ins advance its seven-step meter; each missed day reverses one step, minting unlocks when both the meter and original badge requirements are complete.
