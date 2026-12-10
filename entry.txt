@@ -1,1 +1,1 @@
-Pair every automatic streak-badge mint with a one-tap share card and "Start Day 1" link that drops viewers straight into their first daily check-in, turning public badge flexes into immediate new streaks.
+Mint a badge on a user's first AgentQuest check-in, then let their latest badge unlock a fresh quest on each daily check-in; completing it builds their streak and mints the next badge.

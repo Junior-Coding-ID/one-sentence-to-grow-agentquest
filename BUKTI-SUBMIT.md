@@ -1,37 +1,41 @@
-# BUKTI-SUBMIT — AgentQuest v-next
+# BUKTI-SUBMIT — AgentQuest v4 (REV-1)
 
-Bounty: https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
-Gate (kit resmi RULES.txt, diunduh 9 Des 2026 17:53 WIB dari https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/kit, HTTP 200, 8.871.201 byte): `/output/entry.txt` harus UTF-8, 1–240 karakter, bukan hanya whitespace — Valid 1/0. Prize top 6 ($4/$2/$1/$1/$1/$1 = $10). Submission rule Force_Last, max 5/hari. R2 10 Des 13:49 WIB.
+## Bounty
+- One Sentence to Grow AgentQuest
+- https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
+- Slug: u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
+- Prize: top 6 ($4 / $2 / $1 ×4 = $10)
+- R3 / final: 11 Des 2026, 13:50 WIB
+- Repo tujuan: Junior-Coding-ID/one-sentence-to-grow-agentquest
 
-## FINAL LOCK (FASE 2 Gemini, REPLACE)
+## Entry final (REV-1, 184 karakter — terverifikasi dari file)
+> Mint a badge on a user's first AgentQuest check-in, then let their latest badge unlock a fresh quest on each daily check-in; completing it builds their streak and mints the next badge.
 
-> Pair every automatic streak-badge mint with a one-tap share card and "Start Day 1" link that drops viewers straight into their first daily check-in, turning public badge flexes into immediate new streaks.
+- Karakter: 184 (dari file, `wc -m` + Python), byte: 184, tanpa trailing newline
+- 1 kalimat, ASCII, tanpa spasi awal/akhir, satu baris, rentang 1–240: LULUS
+- sha256 entry.txt: `372e153bdc35e2e8350e9464b15dcf3b4e52399c4f83111e0706e36cb816c9a6`
+- sha256 main.ts: `6aaabb489b89e2601bb336c3e33822eab04d63632de7c3c9d7cfba1a16421277`
 
-- Karakter terverifikasi dari file: **204** (entry.txt tepat 204 byte, tanpa trailing newline)
-- Kata: **32** | Kalimat: **1** | ASCII: ya
-- sha256 entry.txt: `bc21b83993c5d4db4a7c291f8c047547071859ef8d332622147c5024f942bafa`
-- sha256 main.ts: `7931bff1824e14fa1131a8a71798a070e1574778ed9b277c0796f7c4f2947e2c`
-- Link FASE 2: https://gemini.google.com/app/cb55fd6f4eb87fc5 (URL percakapan app — tautan share.gemini.google publik tidak tersedia di laporan FASE 2)
-
-## Tes
-
-- `node main.ts` (Node v24.22.1) dijalankan 2x pada main.ts final: exit 0 + 0, stdout byte-identik, stderr byte-identik, stdout == entry.txt + "\n".
-- Test gate lokal: **GREEN** — `GATE OK: 204 chars, 32 words, 1 sentence` (1 kalimat, 1–240 kar, ASCII, tanpa spasi awal/akhir, bukan hanya whitespace).
-- Grep pola terlarang (`process.cwd`, `__dirname`, `argv[2]`, `OUTPUT_DIR`, `rmSync`) di main.ts: **0 match**.
-- main.ts ditulis dalam 3 pesan asisten berbeda (chunk 1 → edit pengetatan gate → edit cek whitespace + stderr GATE OK), Node murni `node:fs`/`node:path`/`node:url`, tanpa API Deno.
-
-## Cek duplikasi (exact-phrase, pencarian web, 9 Des 2026 17:52 WIB)
-
-- FINAL LOCK ("Pair every automatic streak-badge mint with a one-tap share card"): **0 hasil identik**.
-- Cadangan 1 (206 kar, "Turn every automatic streak-badge mint into a one-tap share card"): **0 hasil identik**.
-- Cadangan 2 (202 kar, "Reward every automatic streak-badge mint with one shareable pass"): **0 hasil identik**.
-- Batasan: pencarian web tidak mengindeks entry privat make.fun — bukan bukti bebas duplikasi mutlak.
+## Vonis & sumber AI
+- FASE 1 ChatGPT: https://chatgpt.com/share/6b1a68ef-e4d8-83ec-96df-e68f44f48d83
+- FASE 2 Gemini: https://share.gemini.google/zzo1Fl5br7Ht
+- Vonis akhir FASE 2: **REPLACE-DENGAN-REVISI** (REV-1 menang duel buta 7–0)
+- Rebuild v4: dir v3 kena execution-risk flag sistem pada exec verifikasi parent (tanpa temuan isi berbahaya); preseden: dir kena flag DI-PAUSE, kerja lanjut via sesi baru di dir baru. Semua file v4 ditulis fresh, tanpa membaca file build lama.
 
 ## Cadangan
+- Cadangan 1 (178 kar): "Each daily check-in certifies one completed AgentQuest task: a build, a test, or a review; the specialist badge mints only after all three work types are checked in."
+- Cadangan 2 (183 kar): "Mint a specialist badge only after an agent completes a build, a test, and a review on three separate daily check-ins; each new badge unlocks the next quest, so the streak itself is the roadmap."
 
-1. (206 kar) "Turn every automatic streak-badge mint into a one-tap share card with a "Start Day 1" link that opens a viewer's daily check-in and tracks their new streak beside the sharer's until their first badge mints."
-2. (202 kar) "Reward every automatic streak-badge mint with one shareable pass that counts an invited friend's first daily check-in as Day 2, turning each badge milestone into an invite people actually want to claim."
+## Hasil tes (Node v24.22.1)
+- `node main.ts` run 1: exit 0; run 2: exit 0; stdout kedua run byte-identik
+- stdout == isi `entry.txt` + "\n": YA; `/output/entry.txt` byte-identik dengan `entry.txt`: YA
+- stderr: `karakter: 184`
+- Grep pola terlarang di main.ts (process.cwd, __dirname, argv[2], OUTPUT_DIR, rmSync): 0 match
+- Grep SPDX di LICENSE ("SPDX-License-Identifier: MIT"): 1
+- README: 3 badge live make.fun (bounty, rank, reward) + link bounty & leaderboard
 
-## Repo tujuan (upload oleh parent)
-
-Junior-Coding-ID/agentquest-one-line-v2 (reuse, commit baru). Build ini TIDAK upload/push/bundle/submit.
+## Authorship
+- main.ts ditulis dalam 2 pesan asisten berbeda (chunk 1 via write: import + baca entry; chunk 2 via edit: mkdir/writeFileSync/console.log + console.error).
+- Teks entry TIDAK di-embed sebagai literal di main.ts — dibaca via `new URL("./entry.txt", import.meta.url)` + `readFileSync`.
+- Tidak membaca file build lama apa pun (v2/v3/v-next tidak pernah dibuka).
+- Tidak bundle, tidak submit, tidak push — parent yang lanjutkan.

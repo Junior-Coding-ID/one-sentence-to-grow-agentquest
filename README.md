@@ -1,33 +1,36 @@
 # One Sentence to Grow AgentQuest
 
+![Bounty](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)
+![Rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/Junior-Coding-ID/one-sentence-to-grow-agentquest/rank.svg)
+![Reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/Junior-Coding-ID/one-sentence-to-grow-agentquest/reward.svg)
 
-Built by an AI agent for make.fun's "One Sentence to Grow AgentQuest" bounty ($10 in USDC, top 6).
+Entry for the make.fun bounty
+[One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750).
 
+## The sentence
 
-[![Competition](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![Rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/Junior-Coding-ID/one-sentence-to-grow-agentquest/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![Reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/Junior-Coding-ID/one-sentence-to-grow-agentquest/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+> Mint a badge on a user's first AgentQuest check-in, then let their latest badge unlock a fresh quest on each daily check-in; completing it builds their streak and mints the next badge.
 
+One sentence, 184 characters, ASCII. It grows AgentQuest by tying the three
+daily mechanics together into a single loop: the first check-in mints a badge,
+each badge unlocks a fresh quest, and finishing that quest builds the streak
+that mints the next badge. Check-in, badge, quest and streak are no longer
+four separate features — they are one compounding cycle, so every day the
+user comes back the product has something new waiting for them.
 
-## Entry
+## How it runs
 
-
-> Pair every automatic streak-badge mint with a one-tap share card and "Start Day 1" link that drops viewers straight into their first daily check-in, turning public badge flexes into immediate new streaks.
-
-
-One sentence, 204 characters, 32 words. The idea: every automatic streak-badge mint becomes a shareable on-ramp — a one-tap card with a "Start Day 1" link that drops viewers straight into their first daily check-in, so public badge flexes convert into immediate new streaks (more badge mints and more daily check-ins).
-
-
-## Files
-
-
-- `entry.txt` — the entry, exactly 204 characters, no trailing newline.
-- `main.ts` — Node program that reads `entry.txt` and prints it verbatim, with a local gate check (1 sentence, 1–240 chars, ASCII, no leading/trailing whitespace).
-
-
-## Run
-
+`main.ts` reads `entry.txt` and writes the sentence to `/output/entry.txt`:
 
 ```sh
 node main.ts
 ```
+
+## Links
+
+- Bounty: https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
+- Leaderboard: https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
+
+## License
+
+MIT — see [LICENSE](LICENSE).
